@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kalyan Smile Studio — Dental &amp; Implant Care</title>
+  <meta name="description" content="Gentle, transparent dental care with same-day WhatsApp booking, clear fees, and ISO-grade sterilization." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="topbar" aria-label="Clinic navigation">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Clinic home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 3.5C5 3.5 3.5 5.2 3.5 7.5c0 2.6 1.2 4.8 1.9 7.8.4 1.8.8 4.2 1.9 4.2 1 0 1.4-1.8 2-3.4.5-1.3 1.4-2.1 2.7-2.1s2.2.8 2.7 2.1c.6 1.6 1 3.4 2 3.4 1.1 0 1.5-2.4 1.9-4.2.7-3 1.9-5.2 1.9-7.8 0-2.3-1.5-4-3.5-4-1.6 0-2.6.8-3.5 1.3-.9.5-2.1.5-3 0C9.6 4.3 8.6 3.5 7 3.5Z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-clinic-name>Kalyan Smile Studio</span>
+          <span class="brand-area" data-clinic-area>HRBR Layout &amp; Hennur Main Rd, Bengaluru</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <a href="#book" class="btn btn-sm btn-primary">Book Now</a>
+        <button type="button" class="customize-icon-btn is-hidden" id="customizeMobileBtn" aria-label="Customize for Clinic" title="Customize for Clinic">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="21" x2="4" y2="14"></line>
+            <line x1="4" y1="10" x2="4" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12" y2="3"></line>
+            <line x1="20" y1="21" x2="20" y2="16"></line>
+            <line x1="20" y1="12" x2="20" y2="3"></line>
+            <line x1="1" y1="14" x2="7" y2="14"></line>
+            <line x1="9" y1="8" x2="15" y2="8"></line>
+            <line x1="17" y1="16" x2="23" y2="16"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="rating-pill">
+            <svg class="star-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+            <span id="ratingBadgeText">4.9 ★ Google Rated (240+ Reviews)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Thoughtful, painless dental care at <span class="hero-clinic-highlight" data-clinic-name>Kalyan Smile Studio</span>
+          </h1>
+          <p class="hero-subtitle">
+            Serving families across <span data-clinic-area>HRBR Layout &amp; Hennur Main Rd, Bengaluru</span> with specialist-led treatments, upfront pricing, and zero-wait WhatsApp scheduling.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#book" class="btn btn-whatsapp btn-lg" id="heroWhatsappLink" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.16 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42ZM12.07 21.82h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.86-9.89 9.86Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>Book on WhatsApp</span>
+            </a>
+            <a href="tel:+919845012345" class="btn btn-secondary btn-lg" data-call-link>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call Clinic</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Clinical Trust Card -->
+        <aside class="trust-card" aria-label="Clinic standards">
+          <p class="trust-eyebrow">Clinical Standards</p>
+          <h2 class="trust-heading">Designed for calm, predictable visits</h2>
+          <ul class="trust-list">
+            <li>
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
+              </span>
+              <div>
+                <strong>0% EMI Available</strong>
+                <span>Flexible monthly plans on aligners, crowns &amp; implants</span>
+              </div>
+            </li>
+            <li>
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <strong>ISO Sterilization</strong>
+                <span>7-step Class-B autoclave pouch protocol for every patient</span>
+              </div>
+            </li>
+            <li>
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <div>
+                <strong>Same-Day Emergency Slots</strong>
+                <span>Priority relief for acute toothache, swelling &amp; chipped teeth</span>
+              </div>
+            </li>
+            <li>
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="8" rx="2"/><path d="M5 11l2-5h10l2 5"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg>
+              </span>
+              <div>
+                <strong>Walk-in Parking</strong>
+                <span>Dedicated two-wheeler &amp; car parking right outside the clinic</span>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 15-Second WhatsApp Appointment Composer -->
+    <section class="section section-alt" id="book">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Instant Scheduling</p>
+          <h2>Book your visit in 15 seconds</h2>
+          <p class="section-lead">Pick your treatment and preferred time. We confirm directly on WhatsApp—no app download or login needed.</p>
+        </div>
+
+        <div class="composer-card">
+          <div class="composer-steps">
+            <!-- Step 1 -->
+            <div class="composer-step">
+              <div class="step-label"><span class="step-num">1</span> Select treatment</div>
+              <div class="pill-group" id="treatmentPills" role="group" aria-label="Treatment options">
+                <button type="button" class="choice-pill is-active" data-treatment="General Checkup">General Checkup</button>
+                <button type="button" class="choice-pill" data-treatment="Painless Root Canal">Painless Root Canal</button>
+                <button type="button" class="choice-pill" data-treatment="Braces & Aligners">Braces &amp; Aligners</button>
+                <button type="button" class="choice-pill" data-treatment="Dental Implants">Dental Implants</button>
+                <button type="button" class="choice-pill" data-treatment="Scaling & Polishing">Scaling &amp; Polishing</button>
+                <button type="button" class="choice-pill" data-treatment="Pediatric Care">Pediatric Care</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="composer-step">
+              <div class="step-label"><span class="step-num">2</span> Preferred day</div>
+              <div class="pill-group" id="dayPills" role="group" aria-label="Preferred day">
+                <button type="button" class="choice-pill is-active" data-day="Today">Today</button>
+                <button type="button" class="choice-pill" data-day="Tomorrow">Tomorrow</button>
+                <button type="button" class="choice-pill" data-day="This Weekend">This Weekend</button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="composer-step">
+              <div class="step-label"><span class="step-num">3</span> Preferred slot</div>
+              <div class="pill-group" id="slotPills" role="group" aria-label="Preferred time slot">
+                <button type="button" class="choice-pill is-active" data-slot="10:00 AM – 1:00 PM">10:00 AM – 1:00 PM</button>
+                <button type="button" class="choice-pill" data-slot="2:00 PM – 5:00 PM">2:00 PM – 5:00 PM</button>
+                <button type="button" class="choice-pill" data-slot="5:00 PM – 8:30 PM">5:00 PM – 8:30 PM</button>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="composer-step">
+              <label for="patientNameInput" class="step-label"><span class="step-num">4</span> Your name (optional)</label>
+              <input type="text" id="patientNameInput" class="text-input" placeholder="e.g., Karthik M." maxlength="60" autocomplete="name" />
+            </div>
+          </div>
+
+          <div class="composer-preview-panel">
+            <div class="preview-header">
+              <span>WhatsApp Message Preview</span>
+              <span class="preview-tag">Ready to send</span>
+            </div>
+            <p class="preview-bubble" id="whatsappPreviewText"></p>
+            <a href="#" id="composerWhatsappBtn" class="btn btn-whatsapp btn-lg btn-block" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.16 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42ZM12.07 21.82h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.86-9.89 9.86Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>Send Appointment Request on WhatsApp</span>
+            </a>
+            <p class="preview-footnote">Typical response time: under 10 minutes during clinic hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Treatments & Starting Fees -->
+    <section class="section" id="treatments">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Upfront Pricing</p>
+          <h2>Transparent treatments &amp; starting fees</h2>
+          <p class="section-lead">Exact treatment plans and written estimates are shared before any procedure begins.</p>
+        </div>
+
+        <div class="treatments-grid">
+          <article class="fee-card">
+            <div class="fee-top">
+              <h3>Consultation</h3>
+              <span class="fee-price">₹400</span>
+            </div>
+            <p class="fee-desc">Comprehensive oral exam, digital treatment plan, and clear cost breakdown.</p>
+            <button type="button" class="btn btn-outline btn-sm book-treatment-btn" data-book-treatment="General Checkup">Book This</button>
+          </article>
+
+          <article class="fee-card">
+            <div class="fee-top">
+              <h3>Ultrasonic Scaling</h3>
+              <span class="fee-price">₹1,200</span>
+            </div>
+            <p class="fee-desc">Gentle plaque &amp; tartar removal with enamel polishing for healthy gums.</p>
+            <button type="button" class="btn btn-outline btn-sm book-treatment-btn" data-book-treatment="Scaling & Polishing">Book This</button>
+          </article>
+
+          <article class="fee-card">
+            <div class="fee-top">
+              <h3>Painless RCT</h3>
+              <span class="fee-price">₹4,500</span>
+            </div>
+            <p class="fee-desc">Single-sitting rotary endodontics under digital apex control &amp; numbing gel.</p>
+            <button type="button" class="btn btn-outline btn-sm book-treatment-btn" data-book-treatment="Painless Root Canal">Book This</button>
+          </article>
+
+          <article class="fee-card">
+            <div class="fee-top">
+              <h3>Ceramic Crowns</h3>
+              <span class="fee-price">₹5,500</span>
+            </div>
+            <p class="fee-desc">Natural shade-matched zirconia &amp; porcelain caps with warranty coverage.</p>
+            <button type="button" class="btn btn-outline btn-sm book-treatment-btn" data-book-treatment="Ceramic Crowns">Book This</button>
+          </article>
+
+          <article class="fee-card">
+            <div class="fee-top">
+              <h3>Clear Aligners</h3>
+              <span class="fee-price">₹45,000</span>
+            </div>
+            <p class="fee-desc">Removable, nearly invisible trays with 3D smile preview and 0% EMI options.</p>
+            <button type="button" class="btn btn-outline btn-sm book-treatment-btn" data-book-treatment="Braces & Aligners">Book This</button>
+          </article>
+
+          <article class="fee-card">
+            <div class="fee-top">
+              <h3>Dental Implants</h3>
+              <span class="fee-price">₹24,000</span>
+            </div>
+            <p class="fee-desc">Biocompatible titanium implants for permanent, natural-feeling tooth replacement.</p>
+            <button type="button" class="btn btn-outline btn-sm book-treatment-btn" data-book-treatment="Dental Implants">Book This</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead Doctor & Clinic Hygiene Strip -->
+    <section class="section section-teal" id="doctor">
+      <div class="container doctor-grid">
+        <div class="doctor-bio">
+          <p class="eyebrow eyebrow-light">Lead Clinician</p>
+          <h2 id="doctorNameHeading" data-doctor-name>Dr. Ananya Rao, MDS</h2>
+          <p class="doctor-cred">MDS — Endodontics &amp; Cosmetic Dentistry &middot; 12+ Yrs Experience</p>
+          <p class="doctor-summary">
+            Focused on conservative, tooth-saving dentistry with calm chairside communication. Every procedure follows strict hospital-grade asepsis so anxious patients and children feel at ease.
+          </p>
+        </div>
+
+        <div class="hygiene-grid" aria-label="Clinic equipment and hygiene standards">
+          <div class="hygiene-item">
+            <h3>Class-B Autoclave</h3>
+            <p>Vacuum-sealed sterilization pouches opened fresh in front of every patient.</p>
+          </div>
+          <div class="hygiene-item">
+            <h3>Digital RVG X-Ray</h3>
+            <p>Low-radiation intraoral imaging with instant chairside diagnosis.</p>
+          </div>
+          <div class="hygiene-item">
+            <h3>Painless Anesthesia</h3>
+            <p>Topical numbing gel and buffered local delivery for gentle procedures.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local Patient Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Patient Stories</p>
+          <h2>Trusted by neighbours across North-East Bengaluru</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “Booked a same-day slot on WhatsApp before work at Manyata Tech Park. My root canal was genuinely painless and the fee matched the estimate to the rupee.”
+            </p>
+            <div class="review-author">
+              <strong>Rohan Kulkarni</strong>
+              <span>Manyata Tech Park &middot; Root Canal</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “Cleanest clinic I have visited around Kalyan Nagar. They explained my daughter’s treatment calmly and didn’t push any unnecessary procedures.”
+            </p>
+            <div class="review-author">
+              <strong>Meenakshi Iyer</strong>
+              <span>Kalyan Nagar &middot; Pediatric Checkup</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “Easy parking off Hennur Main Road and zero waiting time. Got ultrasonic scaling done in 30 minutes on a Saturday morning.”
+            </p>
+            <div class="review-author">
+              <strong>Arjun Menon</strong>
+              <span>Hennur &middot; Scaling &amp; Polishing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinic Hours, Location & Interactive Desk Review QR Standee -->
+    <section class="section section-alt" id="location">
+      <div class="container location-grid">
+        <div class="location-info">
+          <p class="eyebrow">Visit Us</p>
+          <h2>Clinic hours &amp; directions</h2>
+
+          <div class="info-card">
+            <div class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong id="addressClinicName" data-clinic-name>Kalyan Smile Studio</strong>
+                <p id="addressClinicArea" data-clinic-area>HRBR Layout &amp; Hennur Main Rd, Bengaluru</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <div>
+                <strong>Clinic Timings</strong>
+                <p>Mon–Sat: 9:30 AM – 8:30 PM<br />Sunday: 10:00 AM – 2:00 PM</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <strong>Reception Desk</strong>
+                <p><a href="tel:+919845012345" class="text-link" data-call-link id="displayPhoneText">+91 98450 12345</a></p>
+              </div>
+            </div>
+
+            <div class="info-actions">
+              <a href="#" id="mapsDirectionLink" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+              <button type="button" id="openQrModalBtn" class="btn btn-outline btn-sm">Preview Printable Google Review QR Card</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-frame-wrap">
+          <iframe
+            title="Clinic neighborhood map — Hennur &amp; Kalyan Nagar, Bengaluru"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=77.626%2C13.018%2C77.650%2C13.038&amp;layer=mapnik&amp;marker=13.028%2C77.638"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-clinic-name>Kalyan Smile Studio</strong> &middot; <span data-clinic-area>HRBR Layout &amp; Hennur Main Rd, Bengaluru</span></p>
+      <p class="footer-note">Same-day WhatsApp scheduling &middot; Upfront treatment estimates</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar (<= 768px) -->
+  <div class="mobile-sticky-bar" role="region" aria-label="Quick contact actions">
+    <a href="tel:+919845012345" class="btn btn-secondary mobile-bar-btn" data-call-link>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Call Now</span>
+    </a>
+    <a href="#book" class="btn btn-whatsapp mobile-bar-btn" id="mobileWhatsappLink" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.16 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42ZM12.07 21.82h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.86-9.89 9.86Z"/>
+      </svg>
+      <span>Book on WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Floating Desktop 'Customize for Clinic' Pill -->
+  <button type="button" class="customize-pill is-hidden" id="customizeDesktopPill">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="4" y1="21" x2="4" y2="14"></line>
+      <line x1="4" y1="10" x2="4" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="12"></line>
+      <line x1="12" y1="8" x2="12" y2="3"></line>
+      <line x1="20" y1="21" x2="20" y2="16"></line>
+      <line x1="20" y1="12" x2="20" y2="3"></line>
+      <line x1="1" y1="14" x2="7" y2="14"></line>
+      <line x1="9" y1="8" x2="15" y2="8"></line>
+      <line x1="17" y1="16" x2="23" y2="16"></line>
+    </svg>
+    <span>Customize for Clinic</span>
+  </button>
+
+  <!-- Customizer Slide-Over Modal -->
+  <div class="modal-backdrop" id="customizerModal" hidden aria-hidden="true">
+    <div class="slide-over" role="dialog" aria-modal="true" aria-labelledby="customizerTitle">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Prospect Preview Builder</p>
+          <h2 id="customizerTitle">Customize for Clinic</h2>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeCustomizerBtn" aria-label="Close customizer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <form id="customizerForm" class="customizer-form">
+        <label class="form-field">
+          <span>Clinic Name</span>
+          <input type="text" id="custName" placeholder="e.g., Kripa Dental Clinic" required />
+        </label>
+        <label class="form-field">
+          <span>Area / Locality</span>
+          <input type="text" id="custArea" placeholder="e.g., Hennur Bande, Bengaluru" required />
+        </label>
+        <label class="form-field">
+          <span>Lead Doctor</span>
+          <input type="text" id="custDoctor" placeholder="e.g., Dr. Kavitha Nair, MDS" required />
+        </label>
+        <label class="form-field">
+          <span>WhatsApp / Phone Number (with 91)</span>
+          <input type="tel" id="custPhone" placeholder="e.g., 919845012345" required />
+        </label>
+        <label class="form-field">
+          <span>Google Maps URL (optional)</span>
+          <input type="url" id="custMaps" placeholder="https://maps.google.com/..." />
+        </label>
+
+        <div class="generated-url-box">
+          <span class="generated-url-label">Client Preview URL (customizer hidden automatically)</span>
+          <code id="generatedUrlText" class="generated-url-code"></code>
+        </div>
+
+        <div class="customizer-actions">
+          <button type="button" id="copyClientUrlBtn" class="btn btn-secondary">Copy Client URL</button>
+          <a href="#" id="openClientUrlBtn" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Open Client Preview</a>
+        </div>
+        <p class="copy-status" id="copyStatusMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Printable Google Review QR Desk Standee Modal -->
+  <div class="modal-backdrop" id="qrModal" hidden aria-hidden="true">
+    <div class="qr-dialog" role="dialog" aria-modal="true" aria-labelledby="qrDialogTitle">
+      <div class="modal-header no-print">
+        <div>
+          <p class="eyebrow">Reception Desk Standee (A5)</p>
+          <h2 id="qrDialogTitle">Google Review QR Card</h2>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeQrModalBtn" aria-label="Close QR preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="standee-sheet" id="printableStandee">
+        <div class="standee-badge">Thank You for Visiting</div>
+        <h3 class="standee-clinic-name" id="standeeClinicName" data-clinic-name>Kalyan Smile Studio</h3>
+        <p class="standee-area" id="standeeClinicArea" data-clinic-area>HRBR Layout &amp; Hennur Main Rd, Bengaluru</p>
+
+        <div class="standee-stars" aria-hidden="true">★ ★ ★ ★ ★</div>
+        <p class="standee-prompt">Loved your visit? Scan to leave us a quick Google Review</p>
+
+        <div class="qr-frame" id="qrSvgContainer" aria-label="Scannable Google Review QR Code"></div>
+
+        <p class="standee-caption">Point your phone camera or Google Lens at the code above</p>
+        <div class="standee-footer">
+          <span id="standeeDoctorName" data-doctor-name>Dr. Ananya Rao, MDS</span>
+        </div>
+      </div>
+
+      <div class="qr-modal-actions no-print">
+        <button type="button" id="printQrBtn" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Print / Save PDF</span>
+        </button>
+        <button type="button" id="closeQrSecondaryBtn" class="btn btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
